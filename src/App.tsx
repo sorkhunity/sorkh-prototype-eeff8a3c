@@ -127,9 +127,10 @@ export default function App() {
         {currentRoute === 'home' && (
           <HomeView
             onNavigate={navigateTo}
-            prompts={prompts}
-            courses={courses}
-            showToast={showToast}
+            onOpenAuth={() => {
+              setAuthInitialTab('login');
+              setAuthModalOpen(true);
+            }}
           />
         )}
 
@@ -598,7 +599,7 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <Footer onNavigate={navigateTo} />
+      <Footer setCurrentView={navigateTo} />
 
       {/* Auth Modal */}
       {authModalOpen && (
