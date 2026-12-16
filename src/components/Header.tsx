@@ -9,7 +9,7 @@ interface HeaderProps {
   onOpenProfile: () => void;
 }
 
-export function Header({ currentView, setCurrentView, user = {}, onOpenAuth, onOpenProfile }: HeaderProps) {
+export function Header({ currentView, setCurrentView, user = null, onOpenAuth, onOpenProfile }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navItems = [
