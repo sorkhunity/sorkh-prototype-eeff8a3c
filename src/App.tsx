@@ -109,17 +109,13 @@ export default function App() {
       {/* Header */}
       <Header
         user={user}
-        currentRoute={currentRoute}
-        onNavigate={navigateTo}
-        onOpenLogin={() => {
+        currentView={currentRoute}
+        setCurrentView={navigateTo}
+        onOpenAuth={() => {
           setAuthTab('login');
           setAuthModalOpen(true);
         }}
-        onOpenRegister={() => {
-          setAuthTab('register');
-          setAuthModalOpen(true);
-        }}
-        onLogout={handleLogout}
+        onOpenProfile={() => setProfileModalOpen(true)}
       />
 
       {/* Main View Area */}
