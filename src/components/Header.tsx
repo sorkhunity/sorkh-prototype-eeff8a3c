@@ -2,6 +2,43 @@ import React, { useState } from 'react';
 import { Sparkles, Compass, BookOpen, CreditCard, HelpCircle, ShieldCheck, User, Menu, X, LogIn } from 'lucide-react';
 import userImage1 from '../assets/user-image-6c791b5455174f8988e6e05a1cc61755-1';
 
+// Pixel Art SVG Icons for navigation
+const PixelCompassIcon = ({ className }: { className?: string }) => (
+  <svg className={className} width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+    <path d="M7 1h2v2H7V1zm5 2h2v2h-2V3zM3 3h2v2H3V3zm10 4h2v2h-2V7zM1 7h2v2H1V7zm10 4h2v2h-2v-2zM3 11h2v2H3v-2zm4 2h2v2H7v-2z" />
+  </svg>
+);
+
+const PixelSparkleIcon = ({ className }: { className?: string }) => (
+  <svg className={className} width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+    <path d="M7 0h2v4h4v2H9v4H7V6H3V4h4V0zM3 11h2v2H3v-2zm8 0h2v2h-2v-2z" />
+  </svg>
+);
+
+const PixelBookIcon = ({ className }: { className?: string }) => (
+  <svg className={className} width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+    <path d="M1 2h6v12H1V2zm8 0h6v12H9V2zM3 4h2v2H3V4zm0 4h2v2H3V8zm8-4h2v2h-2V4zm0 4h2v2h-2V8z" />
+  </svg>
+);
+
+const PixelTagIcon = ({ className }: { className?: string }) => (
+  <svg className={className} width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+    <path d="M1 5l6-4h8v8l-6 6-8-10zM5 4a1 1 0 100-2 1 1 0 000 2z" />
+  </svg>
+);
+
+const PixelCreditCardIcon = ({ className }: { className?: string }) => (
+  <svg className={className} width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+    <path d="M1 3h14v10H1V3zm0 2h14v2H1V5zm0 5h14v2H1v-2z" />
+  </svg>
+);
+
+const PixelHelpIcon = ({ className }: { className?: string }) => (
+  <svg className={className} width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+    <path d="M5 2h6v2H5V2zm-2 2h2v2H3V4zm8 0h2v2h-2V4zM5 6h2v4H5V6zm4 2h2v4H9V8zm-2 6h2v2H7v-2z" />
+  </svg>
+);
+
 interface HeaderProps {
   currentView: string;
   setCurrentView: (view: string) => void;
@@ -14,12 +51,12 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navItems = [
-    { id: 'home', label: 'صفحه اصلی', icon: Compass },
-    { id: 'studio', label: 'استودیو پرامپت', icon: Sparkles },
-    { id: 'academy', label: 'آکادمی مایکرو‌لرنینگ', icon: BookOpen },
-    { id: 'standards', label: 'استانداردهای جدید', icon: Sparkles },
-    { id: 'pricing', label: 'قیمت‌گذاری', icon: CreditCard },
-    { id: 'support', label: 'راهنما و پشتیبانی', icon: HelpCircle },
+    { id: 'home', label: 'صفحه اصلی', icon: PixelCompassIcon },
+    { id: 'studio', label: 'استودیو پرامپت', icon: PixelSparkleIcon },
+    { id: 'academy', label: 'آکادمی مایکرو‌لرنینگ', icon: PixelBookIcon },
+    { id: 'standards', label: 'استانداردهای جدید', icon: PixelTagIcon },
+    { id: 'pricing', label: 'قیمت‌گذاری', icon: PixelCreditCardIcon },
+    { id: 'support', label: 'راهنما و پشتیبانی', icon: PixelHelpIcon },
   ];
 
   return (
