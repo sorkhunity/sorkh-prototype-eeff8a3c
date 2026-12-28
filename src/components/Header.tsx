@@ -33,7 +33,7 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
           <div className="w-11 h-11 rounded-xl overflow-hidden bg-slate-800 flex items-center justify-center shadow-md shadow-[#38BDF8]/20 group-hover:scale-105 transition-transform border border-slate-700">
             <img src={userImage1} alt="پرامپت پارادایس" className="w-full h-full object-cover" />
           </div>
-          <div className="flex items-baseline gap-2.5 whitespace-nowrap">
+          <div className="flex flex-col items-start">
             <span className="text-xl font-bold tracking-tight bg-gradient-to-r from-white via-slate-100 to-[#38BDF8] bg-clip-text text-transparent whitespace-nowrap">
               پرامپت پارادایس
             </span>
