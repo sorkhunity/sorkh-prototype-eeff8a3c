@@ -45,6 +45,7 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-1 lg:gap-2">
           {navItems.map((item) => {
+            const Icon = item.icon;
             const isActive = currentView === item.id;
             return (
               <button
@@ -56,10 +57,7 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
                     : 'text-slate-300 hover:text-white hover:bg-[#0F172A]/60'
                 }`}
               >
-                {/* Pixel Art icon representation */}
-                <svg className={`w-4 h-4 ${isActive ? 'text-[#38BDF8]' : 'text-slate-400'}`} viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-                  <path d="M2 2h12v2H2V2zm0 4h3v2H2V6zm5 0h7v2H7V6zm-5 4h8v2H2v-2zm9 0h3v2h-3v-2zM2 12h12v2H2v-2z" />
-                </svg>
+                <Icon className={`w-4 h-4 ${isActive ? 'text-[#38BDF8]' : 'text-slate-400'}`} />
                 <span>{item.label}</span>
               </button>
             );
