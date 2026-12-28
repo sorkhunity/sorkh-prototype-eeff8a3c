@@ -9,7 +9,7 @@ export const PixelCatAssistant: React.FC<PixelCatProps> = ({ onNavigate }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [showCustomizer, setShowCustomizer] = useState(false);
   const [messages, setMessages] = useState<Array<{ sender: 'cat' | 'user'; text: string }>>([
-    { sender: 'cat', text: 'سلام میاو! من «پرامپتی»، گربه چیبی و دستیار هوشمند شما در پرامپت پارادایس هستم! چطور می‌تونم کمکت کنم؟ 🐾' }
+    { sender: 'cat', text: 'سلام میاو! من «پیکسو»، گربه چیبی و دستیار هوشمند شما در پرامپت پارادایس هستم! چطور می‌تونم کمکت کنم؟ 🐾' }
   ]);
   const [inputVal, setInputVal] = useState('');
   const [isTyping, setIsTyping] = useState(false);
@@ -97,7 +97,7 @@ export const PixelCatAssistant: React.FC<PixelCatProps> = ({ onNavigate }) => {
               </div>
               <div>
                 <h3 className="text-sm font-bold text-white flex items-center gap-1.5">
-                  پرامپتی <span className="text-[10px] bg-[#38BDF8]/20 text-[#38BDF8] px-1.5 py-0.5 rounded-full">دستیار پیکسلی</span>
+                  پیکسو <span className="text-[10px] bg-[#38BDF8]/20 text-[#38BDF8] px-1.5 py-0.5 rounded-full">دستیار پیکسلی</span>
                 </h3>
                 <p className="text-[11px] text-slate-400">همراه هوشمند شما در پرامپت پارادایس</p>
               </div>
@@ -126,7 +126,7 @@ export const PixelCatAssistant: React.FC<PixelCatProps> = ({ onNavigate }) => {
           {showCustomizer && (
             <div className="bg-[#0F172A]/90 p-4 border-b border-slate-800 space-y-3 animate-in fade-in">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-[#38BDF8]">کاستومایز ظاهر پرامپتی</span>
+                <span className="text-xs font-bold text-[#38BDF8]">کاستومایز ظاهر پیکسو</span>
                 <button
                   onClick={() => setShowCustomizer(false)}
                   className="text-[10px] text-slate-400 hover:text-white"
@@ -220,7 +220,7 @@ export const PixelCatAssistant: React.FC<PixelCatProps> = ({ onNavigate }) => {
                   🐱
                 </div>
                 <div className="bg-[#0F172A] border border-slate-800 rounded-2xl rounded-tl-none px-3 py-2 text-xs text-slate-400">
-                  <span className="animate-pulse">پرامپتی در حال تایپ... میاو...</span>
+                  <span className="animate-pulse">پیکسو در حال تایپ... میاو...</span>
                 </div>
               </div>
             )}
@@ -263,7 +263,7 @@ export const PixelCatAssistant: React.FC<PixelCatProps> = ({ onNavigate }) => {
               type="text"
               value={inputVal}
               onChange={e => setInputVal(e.target.value)}
-              placeholder="سؤال خود را از پرامپتی بپرسید..."
+              placeholder="سؤال خود را از پیکسو بپرسید..."
               className="flex-1 rounded-xl bg-slate-800 border border-slate-700 px-3 py-2 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-[#38BDF8]"
             />
             <button
