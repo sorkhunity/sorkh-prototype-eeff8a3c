@@ -1,5 +1,6 @@
 import React from 'react';
 import { Sparkles, Mail, Phone, MapPin, Heart, ShieldAlert } from 'lucide-react';
+import userPhoto_8b49cab14a35a74b7fad8e_1 from "../assets/user-image-6443d9da4a8b49cab14a35a74b7fad8e-1";
 
 interface FooterProps {
   setCurrentView: (view: string) => void;
@@ -13,9 +14,7 @@ export function Footer({ setCurrentView }: FooterProps) {
           {/* Brand Col */}
           <div className="space-y-4 md:col-span-1">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#38BDF8] flex items-center justify-center text-[#0F172A] shadow-md shadow-[#38BDF8]/30">
-                <Sparkles className="w-5 h-5" />
-              </div>
+              <img src={userPhoto_8b49cab14a35a74b7fad8e_1} alt="Image" className="w-10 h-10 rounded-xl shadow-md shadow-[#38BDF8]/30 object-contain" />
               <span className="text-xl font-bold text-white tracking-tight">
                 پرامپت پارادایس
               </span>
