@@ -220,7 +220,14 @@ export default function App() {
                   </button>
                   <button
                     type="button"
-                    onClick={() => showToast('تصویر با موفقیت دانلود شد!')}
+                    onClick={() => {
+                      const a = document.createElement('a');
+                      a.href = activePrompt.imageUrl;
+                      a.download = 'prompt-paradise-artwork.jpg';
+                      a.target = '_blank';
+                      a.click();
+                      showToast('تصویر با موفقیت دانلود شد!');
+                    }}
                     className="flex-1 py-2.5 px-4 rounded-lg bg-[#38BDF8] text-[#0F172A] font-bold text-sm hover:bg-[#38BDF8] transition text-center shadow"
                   >
                     دانلود تصویر نهایی
