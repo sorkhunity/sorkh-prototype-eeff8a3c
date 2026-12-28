@@ -221,8 +221,9 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => {
+                      const sampleImg = prompts[0]?.imageUrl || "/__l5e/assets-v1/68ceadfc-b580-4f18-8679-0088dddd218c/prototype-travel.jpg";
                       const a = document.createElement('a');
-                      a.href = activePrompt.imageUrl;
+                      a.href = sampleImg;
                       a.download = 'prompt-paradise-artwork.jpg';
                       a.target = '_blank';
                       a.click();
