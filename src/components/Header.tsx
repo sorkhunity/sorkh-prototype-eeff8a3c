@@ -96,7 +96,7 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
               className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#38BDF8] hover:bg-[#38bdf8]/90 text-[#0F172A] font-bold text-sm shadow-md shadow-[#38BDF8]/25 transition-all transform active:scale-95"
             >
               <LogIn className="w-4 h-4" />
-              <span>ورود / ثبت‌نام</span>
+              <span className="whitespace-nowrap">ورود / ثبت‌نام</span>
             </button>
           )}
         </div>
