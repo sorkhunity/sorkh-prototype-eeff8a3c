@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sparkles, Mail, Phone, MapPin, Heart, ShieldAlert } from 'lucide-react';
+import { Sparkles, Instagram, Phone, MapPin, Heart, ShieldAlert } from 'lucide-react';
 import userPhoto_8b49cab14a35a74b7fad8e_1 from "../assets/user-image-6443d9da4a8b49cab14a35a74b7fad8e-1";
 
 interface FooterProps {
@@ -71,8 +71,8 @@ export function Footer({ setCurrentView }: FooterProps) {
             <h4 className="text-sm font-bold text-white tracking-wide uppercase">ارتباط با ما</h4>
             <ul className="space-y-3 text-sm text-slate-400">
               <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#38BDF8]" />
-                <span>support@promptparadise.ai</span>
+                <img src={userPhoto_8b49cab14a35a74b7fad8e_1} alt="اینستاگرام پرامپت پارادایس" className="w-4 h-4 object-contain rounded" />
+                <span>PS_Paradise1985</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-[#38BDF8]" />
