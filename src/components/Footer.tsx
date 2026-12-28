@@ -78,10 +78,6 @@ export function Footer({ setCurrentView }: FooterProps) {
                 <Phone className="w-4 h-4 text-[#38BDF8]" />
                 <span>۰۲۱-۸۸۷۷۶۶۵۵ (پشتیبانی تلفنی)</span>
               </li>
-              <li className="flex items-center gap-2.5">
-                <MapPin className="w-4 h-4 text-[#38BDF8]" />
-                <span>تهران، خیابان ولیعصر، برج فناوری</span>
-              </li>
             </ul>
           </div>
         </div>
