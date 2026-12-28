@@ -59,7 +59,7 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
                 }`}
               >
                 <Icon className={`w-4 h-4 ${isActive ? 'text-[#38BDF8]' : 'text-slate-400'}`} />
-                <span>{item.label}</span>
+                <span className="whitespace-nowrap">{item.label}</span>
               </button>
             );
           })}
