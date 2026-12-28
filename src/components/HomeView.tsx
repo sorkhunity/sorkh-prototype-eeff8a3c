@@ -52,7 +52,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
 
             <div className="grid grid-cols-3 gap-4 pt-6 border-t border-slate-700/60">
               <div>
-                <p className="text-2xl font-bold text-white">+۱۵,۰۰۰</p>
+                <p className="text-2xl font-bold text-white">+۱,۰۰۰</p>
                 <p className="text-xs text-slate-400">پرامپت بهینه‌شده</p>
               </div>
               <div>
