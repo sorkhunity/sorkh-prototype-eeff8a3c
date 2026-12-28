@@ -24,7 +24,7 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
 
   return (
     <header className="sticky top-0 z-40 bg-[#1E293B]/95 backdrop-blur-md border-b border-slate-700/50 shadow-lg text-white" dir="rtl">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between flex-row flex-nowrap">
         {/* Brand Logo */}
         <div 
           onClick={() => setCurrentView?.('home')} 
