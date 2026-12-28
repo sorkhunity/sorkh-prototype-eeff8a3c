@@ -56,7 +56,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
                 <p className="text-xs text-slate-400">پرامپت بهینه‌شده</p>
               </div>
               <div>
-                <p className="text-2xl font-bold text-white">۹۸٪</p>
+                <p className="text-2xl font-bold text-white">۹۵٪</p>
                 <p className="text-xs text-slate-400">رضایت کاربران</p>
               </div>
               <div>
