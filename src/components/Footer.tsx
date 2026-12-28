@@ -1,5 +1,6 @@
 import React from 'react';
-import { Sparkles, Instagram, Phone, MapPin, Heart, ShieldAlert } from 'lucide-react';
+import { Sparkles, Instagram, Send, MapPin, Heart, ShieldAlert } from 'lucide-react';
+import brandLogo from '../assets/user-image-6c791b5455174f8988e6e05a1cc61755-1';
 import userPhoto_8b49cab14a35a74b7fad8e_1 from "../assets/user-image-6443d9da4a8b49cab14a35a74b7fad8e-1";
 
 interface FooterProps {
@@ -14,7 +15,7 @@ export function Footer({ setCurrentView }: FooterProps) {
           {/* Brand Col */}
           <div className="space-y-4 md:col-span-1">
             <div className="flex items-center gap-3">
-              <img src={userPhoto_8b49cab14a35a74b7fad8e_1} alt="Image" className="w-10 h-10 rounded-xl shadow-md shadow-[#38BDF8]/30 object-contain" />
+              <img src={brandLogo} alt="پرامپت پارادایس" className="w-10 h-10 rounded-xl shadow-md shadow-[#38BDF8]/30 object-contain" />
               <span className="text-xl font-bold text-white tracking-tight">
                 پرامپت پارادایس
               </span>
@@ -71,12 +72,14 @@ export function Footer({ setCurrentView }: FooterProps) {
             <h4 className="text-sm font-bold text-white tracking-wide uppercase">ارتباط با ما</h4>
             <ul className="space-y-3 text-sm text-slate-400">
               <li className="flex items-center gap-2.5">
-                <img src={userPhoto_8b49cab14a35a74b7fad8e_1} alt="اینستاگرام پرامپت پارادایس" className="w-4 h-4 object-contain rounded" />
+                <Instagram className="w-4 h-4 text-[#38BDF8]" />
                 <span>PS_Paradise1985</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#38BDF8]" />
-                <span>۰۲۱-۸۸۷۷۶۶۵۵ (پشتیبانی تلفنی)</span>
+                <img src={userPhoto_8b49cab14a35a74b7fad8e_1} alt="تلگرام" className="w-4 h-4 object-contain rounded" />
+                <a href="https://t.me/PS_Paradise1985" target="_blank" rel="noopener noreferrer" className="hover:text-[#38BDF8] transition-colors" dir="ltr">
+                  t.me/PS_Paradise1985
+                </a>
               </li>
             </ul>
           </div>
