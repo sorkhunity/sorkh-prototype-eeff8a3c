@@ -17,6 +17,7 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
     { id: 'home', label: 'صفحه اصلی', icon: Compass },
     { id: 'studio', label: 'استودیو پرامپت', icon: Sparkles },
     { id: 'academy', label: 'آکادمی مایکرو‌لرنینگ', icon: BookOpen },
+    { id: 'standards', label: 'استانداردهای جدید', icon: Sparkles },
     { id: 'pricing', label: 'قیمت‌گذاری', icon: CreditCard },
     { id: 'support', label: 'راهنما و پشتیبانی', icon: HelpCircle },
   ];
