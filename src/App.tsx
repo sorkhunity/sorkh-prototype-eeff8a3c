@@ -2,6 +2,7 @@ import SorkhAccountCenter from "./components/SorkhAccountCenter";
 import React, { useState, useEffect } from 'react';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
+import { PixelCatAssistant } from './components/PixelCatAssistant';
 import { HomeView } from './components/HomeView';
 import { AuthModal } from './components/AuthModal';
 import { DEFAULT_PROMPTS, DEFAULT_COURSES, DEFAULT_FAQS } from './data/mockData';
@@ -605,6 +606,9 @@ export default function App() {
       {/* Footer */}
       <Footer setCurrentView={navigateTo} />
 
+      {/* Pixel Cat Assistant (Chibi / Pixel Art AI Assistant) */}
+      <PixelCatAssistant onNavigate={navigateTo} />
+
       {/* Auth Modal */}
       {authModalOpen && (
         <AuthModal
@@ -620,7 +624,7 @@ export default function App() {
 
       {/* Toast Notification */}
       {toastMessage && (
-        <div className="fixed bottom-6 left-6 z-50 bg-[#1E293B] text-white border border-[#38BDF8] px-5 py-3 rounded-2xl shadow-2xl flex items-center gap-3 animate-bounce">
+        <div className="fixed bottom-6 right-6 z-50 bg-[#1E293B] text-white border border-[#38BDF8] px-5 py-3 rounded-2xl shadow-2xl flex items-center gap-3 animate-bounce">
           <div className="w-2.5 h-2.5 rounded-full bg-[#38BDF8]" />
           <span className="text-sm font-medium">{toastMessage}</span>
         </div>
