@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Sparkles, Compass, BookOpen, CreditCard, HelpCircle, ShieldCheck, User, Menu, X, LogIn } from 'lucide-react';
+import userImage1 from '../assets/user-image-6c791b5455174f8988e6e05a1cc61755-1';
 
 interface HeaderProps {
   currentView: string;
@@ -28,8 +29,8 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
           onClick={() => setCurrentView?.('home')} 
           className="flex items-center gap-3 cursor-pointer group"
         >
-          <div className="w-11 h-11 rounded-xl bg-gradient-to-tr from-[#38BDF8] to-[#38BDF8] flex items-center justify-center shadow-md shadow-[#38BDF8]/20 group-hover:scale-105 transition-transform">
-            <Sparkles className="w-6 h-6 text-[#0F172A]" />
+          <div className="w-11 h-11 rounded-xl overflow-hidden bg-slate-800 flex items-center justify-center shadow-md shadow-[#38BDF8]/20 group-hover:scale-105 transition-transform border border-slate-700">
+            <img src={userImage1} alt="پرامپت پارادایس" className="w-full h-full object-cover" />
           </div>
           <div>
             <span className="text-xl font-bold tracking-tight bg-gradient-to-r from-white via-slate-100 to-[#38BDF8] bg-clip-text text-transparent">
