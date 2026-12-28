@@ -77,7 +77,7 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
             }`}
           >
             <ShieldCheck className="w-4 h-4 text-[#38BDF8] group-hover:text-[#0F172A]" />
-            <span>پنل مدیریت</span>
+            <span className="whitespace-nowrap">پنل مدیریت</span>
           </button>
 
           {user ? (
