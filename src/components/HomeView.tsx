@@ -21,7 +21,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
               <span>پلتفرم هوش مصنوعی نسل جدید برای خلق گرافیک</span>
             </div>
             
-            <h1 className="text-xl font-extrabold tracking-tight text-white sm:text-2xl lg:text-3xl leading-[2.2]">
+            <h1 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl lg:text-4xl leading-[1.8]">
               تبدیل ایده‌های ساده به <br />
               <span className="text-[#38BDF8]">پرامپت‌های حرفه‌ای</span> و <br />
               گرافیک خیره‌کننده
