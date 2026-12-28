@@ -16,7 +16,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
 
         <div className="relative grid gap-12 lg:grid-cols-2 lg:items-center">
           <div className="space-y-6">
-            <div className="inline-flex items-center gap-2 rounded-full bg-[#38BDF8]/10 px-4 py-1.5 text-sm font-medium text-[#0F172A] border border-[#38BDF8]/20">
+            <div className="inline-flex items-center gap-2 rounded-full bg-[#38BDF8]/25 px-4 py-1.5 text-sm font-medium text-white border border-[#38BDF8]/40">
               <Sparkles className="h-4 w-4" />
               <span>پلتفرم هوش مصنوعی نسل جدید برای خلق گرافیک</span>
             </div>
