@@ -27,7 +27,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
               گرافیک خیره‌کننده
             </h1>
             
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed whitespace-nowrap overflow-x-auto">
+            <p className="text-lg text-slate-300 leading-relaxed">
               با «پرامپت پارادایس» بدون نیاز به دانش زبان انگلیسی فنی یا مهارت پیچیده طراحی، ایده‌های خود را به تصاویر تجاری، هنری و محصولات قابل فروش تبدیل کنید.
             </p>
 
