@@ -28,7 +28,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
             </h1>
             
             <p className="text-lg text-slate-300 leading-relaxed">
-              با «پرامپت پارادایس» بدون نیاز به دانش زبان انگلیسی فنی یا مهارت پیچیده طراحی، ایده‌های خود را به تصاویر تجاری، هنری و محصولات قابل فروش تبدیل کنید.
+              با «Prompt paradise» بدون نیاز به دانش زبان انگلیسی فنی یا مهارت پیچیده طراحی، ایده‌های خود را به تصاویر تجاری، هنری و محصولات قابل فروش تبدیل کنید.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">

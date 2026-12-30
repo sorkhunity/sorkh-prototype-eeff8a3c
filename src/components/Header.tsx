@@ -37,7 +37,7 @@ export function Header({ currentView, setCurrentView, user = null, onOpenAuth, o
               Prompt paradise
             </span>
             <span className="text-[11px] text-slate-400 font-medium tracking-wide">
-              Prompt Paradise AI Studio
+              Prompt paradise AI Studio
             </span>
           </div>
         </div>
