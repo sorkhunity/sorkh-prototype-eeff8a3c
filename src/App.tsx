@@ -195,7 +195,7 @@ export default function App() {
               <div className="lg:col-span-6 flex flex-col justify-between bg-[#0F172A] p-6 rounded-xl border border-slate-700/80">
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
-                    <span className="text-sm font-bold text-[#38BDF8]">خروجی هوشمند پرامپت پارادایس</span>
+                    <span className="text-sm font-bold text-[#38BDF8]">خروجی هوشمند Prompt paradise</span>
                     <span className="text-xs text-slate-400 bg-[#1E293B] px-2.5 py-1 rounded">کیفیت 4K</span>
                   </div>
                   <div className="relative aspect-video rounded-lg overflow-hidden border border-slate-700">
