@@ -94,7 +94,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
       {/* Features Grid */}
       <section className="space-y-8">
         <div className="text-center max-w-2xl mx-auto space-y-3">
-          <h2 className="text-3xl font-bold text-white">چرا «پرامپت پارادایس» انتخاب اول طراحان است؟</h2>
+          <h2 className="text-3xl font-bold text-white">چرا «Prompt paradise» انتخاب اول طراحان است؟</h2>
           <p className="text-slate-400">ترکیب قدرتمند هوش مصنوعی زبانی و ابزارهای تجاری برای سرعت بخشیدن به کسب‌وکار شما</p>
         </div>
 
