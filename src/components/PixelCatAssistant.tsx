@@ -9,7 +9,7 @@ export const PixelCatAssistant: React.FC<PixelCatProps> = ({ onNavigate }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [showCustomizer, setShowCustomizer] = useState(false);
   const [messages, setMessages] = useState<Array<{ sender: 'cat' | 'user'; text: string }>>([
-    { sender: 'cat', text: 'سلام میاو! من «پیکسو»، گربه چیبی و دستیار هوشمند شما در پرامپت پارادایس هستم! چطور می‌تونم کمکت کنم؟ 🐾' }
+    { sender: 'cat', text: 'سلام میاو! من «پیکسو»، گربه چیبی و دستیار هوشمند شما در Prompt paradise هستم! چطور می‌تونم کمکت کنم؟ 🐾' }
   ]);
   const [inputVal, setInputVal] = useState('');
   const [isTyping, setIsTyping] = useState(false);
@@ -99,7 +99,7 @@ export const PixelCatAssistant: React.FC<PixelCatProps> = ({ onNavigate }) => {
                 <h3 className="text-sm font-bold text-white flex items-center gap-1.5">
                   پیکسو <span className="text-[10px] bg-[#38BDF8]/20 text-[#38BDF8] px-1.5 py-0.5 rounded-full">دستیار پیکسلی</span>
                 </h3>
-                <p className="text-[11px] text-slate-400">همراه هوشمند شما در پرامپت پارادایس</p>
+                <p className="text-[11px] text-slate-400">همراه هوشمند شما در Prompt paradise</p>
               </div>
             </div>
 
