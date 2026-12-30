@@ -1,6 +1,9 @@
 import React from 'react';
 import { Sparkles, ArrowRight, Wand2, BookOpen, ShieldCheck, CheckCircle2, TrendingUp, Image as ImageIcon, Zap, Layers, Star } from 'lucide-react';
 import userImage1 from "../assets/user-image-198aeabd5f0a41ce9fa7a6bee101566e-1";
+import userImage2 from "../assets/user-image-6443d9da4a8b49cab14a35a74b7fad8e-1";
+import userImage3 from "../assets/user-image-6c791b5455174f8988e6e05a1cc61755-1";
+import userImage4 from "../assets/user-image-c26dc6cc4f5847bbad4fb49ff2c43255-1";
 import userPhoto_5847bbad4fb49ff2c43255_1 from "../assets/user-image-c26dc6cc4f5847bbad4fb49ff2c43255-1";
 
 interface HomeViewProps {

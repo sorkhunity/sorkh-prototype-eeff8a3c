@@ -85,75 +85,75 @@ export function AuthModal({ isOpen, onClose, onSuccess }: AuthModalProps) {
         {/* Top Header Banner */}
         <div className="px-6 pt-6 pb-4 bg-[#0F172A] border-b border-[#0F172A] flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-[#38BDF8] flex items-center justify-center text-[#0F172A]">
-              <Sparkles className="w-5 h-5" />
-            </div>
-            <div>
-              <h3 className="font-bold text-base text-white">پرامپت پارادایس</h3>
-              <p className="text-xs text-slate-400">ورود یا ثبت‌نام در پلتفرم هوش مصنوعی</p>
-            </div>
+          <div className="w-9 h-9 rounded-xl bg-[#38BDF8] flex items-center justify-center text-[#0F172A]">
+          <Sparkles className="w-5 h-5" />
+          </div>
+          <div>
+          <h3 className="font-bold text-base text-white">Prompt paradise</h3>
+          <p className="text-xs text-slate-300">ورود یا ثبت‌نام در پلتفرم هوش مصنوعی</p>
+          </div>
           </div>
           <button 
-            onClick={onClose}
-            className="p-2 text-slate-400 hover:text-white rounded-lg hover:bg-[#0F172A] transition-colors"
-            aria-label="بستن"
+          onClick={onClose}
+          className="p-2 text-slate-300 hover:text-white rounded-lg hover:bg-[#0F172A] transition-colors"
+          aria-label="بستن"
           >
-            <X className="w-5 h-5" />
+          <X className="w-5 h-5" />
           </button>
-        </div>
-
-        {/* Tab Switcher */}
-        <div className="grid grid-cols-2 bg-[#0F172A]/50 p-1.5 mx-6 mt-4 rounded-xl border border-[#0F172A]">
-          <button
-            onClick={() => { setTab('login'); setError(null); }}
-            className={`py-2 text-sm font-medium rounded-lg transition-all ${
-              tab === 'login' 
-                ? 'bg-[#38BDF8] text-[#0F172A] shadow-md' 
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            ورود به حساب
-          </button>
-          <button
-            onClick={() => { setTab('register'); setError(null); }}
-            className={`py-2 text-sm font-medium rounded-lg transition-all ${
-              tab === 'register' 
-                ? 'bg-[#38BDF8] text-[#0F172A] shadow-md' 
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            ثبت‌نام سریع
-          </button>
-        </div>
-
-        {error && (
-          <div className="mx-6 mt-4 p-3 rounded-lg bg-[#38BDF8]/10 border border-[#38BDF8]/30 text-[#0F172A] text-xs flex items-start gap-2">
-            <ShieldCheck className="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5" />
-            <span>{error}</span>
           </div>
-        )}
 
-        <div className="p-6 space-y-4">
+          {/* Tab Switcher */}
+          <div className="grid grid-cols-2 bg-[#0F172A]/50 p-1.5 mx-6 mt-4 rounded-xl border border-slate-700/60">
+          <button
+          onClick={() => { setTab('login'); setError(null); }}
+          className={`py-2 text-sm font-medium rounded-lg transition-all ${
+          tab === 'login' 
+            ? 'bg-[#38BDF8] text-[#0F172A] shadow-md' 
+            : 'text-slate-300 hover:text-white'
+          }`}
+          >
+          ورود به حساب
+          </button>
+          <button
+          onClick={() => { setTab('register'); setError(null); }}
+          className={`py-2 text-sm font-medium rounded-lg transition-all ${
+          tab === 'register' 
+            ? 'bg-[#38BDF8] text-[#0F172A] shadow-md' 
+            : 'text-slate-300 hover:text-white'
+          }`}
+          >
+          ثبت‌نام سریع
+          </button>
+          </div>
+
+          {error && (
+          <div className="mx-6 mt-4 p-3 rounded-lg bg-[#38BDF8]/10 border border-[#38BDF8]/30 text-slate-200 text-xs flex items-start gap-2">
+          <ShieldCheck className="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5" />
+          <span>{error}</span>
+          </div>
+          )}
+
+          <div className="p-6 space-y-4">
           {/* Google Sign-in Button */}
           <button
-            onClick={handleGoogleLogin}
-            disabled={loading}
-            type="button"
-            className="w-full flex items-center justify-center gap-3 py-2.5 px-4 bg-white hover:bg-slate-100 text-[#0F172A] font-medium text-sm rounded-xl border border-[#1E293B] transition-all shadow-sm disabled:opacity-50"
+          onClick={handleGoogleLogin}
+          disabled={loading}
+          type="button"
+          className="w-full flex items-center justify-center gap-3 py-2.5 px-4 bg-white hover:bg-slate-100 text-[#0F172A] font-medium text-sm rounded-xl border border-slate-300 transition-all shadow-sm disabled:opacity-50"
           >
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24">
-              <path fill="#38BDF8" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
-              <path fill="#0F172A" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/>
-              <path fill="#1E293B" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/>
-              <path fill="#38BDF8" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
-            </svg>
-            <span>ورود سریع با حساب گوگل</span>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24">
+          <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+          <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/>
+          <path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/>
+          <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
+          </svg>
+          <span>ورود سریع با حساب گوگل</span>
           </button>
 
           <div className="flex items-center my-4">
-            <div className="flex-grow border-t border-slate-700"></div>
-            <span className="px-3 text-xs text-slate-400">یا با ایمیل</span>
-            <div className="flex-grow border-t border-slate-700"></div>
+          <div className="flex-grow border-t border-slate-700"></div>
+          <span className="px-3 text-xs text-slate-300">یا با ایمیل</span>
+          <div className="flex-grow border-t border-slate-700"></div>
           </div>
 
           {tab === 'login' ? (
