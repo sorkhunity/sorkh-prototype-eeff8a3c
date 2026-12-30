@@ -15,13 +15,13 @@ export function Footer({ setCurrentView }: FooterProps) {
           {/* Brand Col */}
           <div className="space-y-4 md:col-span-1">
             <div className="flex items-center gap-3">
-              <img src={brandLogo} alt="پرامپت پارادایس" className="w-10 h-10 rounded-xl shadow-md shadow-[#38BDF8]/30 object-contain" />
+              <img src={brandLogo} alt="Prompt paradise" className="w-10 h-10 rounded-xl shadow-md shadow-[#38BDF8]/30 object-contain" />
               <span className="text-xl font-bold text-white tracking-tight">
-                پرامپت پارادایس
+                Prompt paradise
               </span>
             </div>
             <p className="text-sm text-slate-400 leading-relaxed">
-              پلتفرم هوش مصنوعی پرامپت پارادایس برای تبدیل ایده‌های ساده کاربران به پرامپت‌های کوتاه و گرافیک‌های تجاری حرفه‌ای.
+              پلتفرم هوش مصنوعی Prompt paradise برای تبدیل ایده‌های ساده کاربران به پرامپت‌های کوتاه و گرافیک‌های تجاری حرفه‌ای.
             </p>
             <div className="flex items-center gap-3 text-xs text-[#38BDF8] font-medium">
               <span className="inline-block w-2 h-2 rounded-full bg-[#38BDF8] animate-pulse"></span>
@@ -89,7 +89,7 @@ export function Footer({ setCurrentView }: FooterProps) {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-[#0F172A]/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <p>© ۱۴۰۳ پرامپت پارادایس. تمام حقوق محفوظ است.</p>
+          <p>© ۱۴۰۳ Prompt paradise. تمام حقوق محفوظ است.</p>
           <div className="flex items-center gap-6">
             <button onClick={() => setCurrentView?.('support')} className="hover:text-slate-200 transition-colors">
               حریم خصوصی
