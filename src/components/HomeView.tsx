@@ -1,9 +1,7 @@
 import React from 'react';
 import { Sparkles, ArrowRight, Wand2, BookOpen, ShieldCheck, CheckCircle2, TrendingUp, Image as ImageIcon, Zap, Layers, Star } from 'lucide-react';
 import userImage1 from "../assets/user-image-198aeabd5f0a41ce9fa7a6bee101566e-1";
-import userImageHero from "../assets/user-image-c26dc6cc4f5847bbad4fb49ff2c43255-1";
-import userImageGallery1 from "../assets/user-image-6443d9da4a8b49cab14a35a74b7fad8e-1";
-import userImageGallery2 from "../assets/user-image-6c791b5455174f8988e6e05a1cc61755-1";
+import userPhoto_5847bbad4fb49ff2c43255_1 from "../assets/user-image-c26dc6cc4f5847bbad4fb49ff2c43255-1";
 
 interface HomeViewProps {
   onNavigate: (view: string) => void;
@@ -77,7 +75,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
                 alt="نمونه خروجی پرامپت پارادایس"
                 className="h-96 w-full object-cover transition-transform duration-700 hover:scale-105"
               />
-              <img src={userImageHero} alt="Image" className="absolute inset-0 opacity-90 object-contain w-full h-full" />
+              <img src={userPhoto_5847bbad4fb49ff2c43255_1} alt="Image" className="absolute inset-0 opacity-90 object-contain" />
               
               <div className="absolute bottom-4 left-4 right-4 rounded-xl bg-[#0F172A]/90 backdrop-blur-md p-4 border border-slate-700">
                 <div className="flex items-center justify-between mb-2">
@@ -153,7 +151,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <div className="group relative overflow-hidden rounded-2xl bg-[#1E293B] border border-[#0F172A]">
-            <img src={userImageGallery1} alt="Image" className="h-64 w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+            <img src={userImage1} alt="Image" className="h-64 w-full object-cover transition-transform duration-500 group-hover:scale-105 object-contain" />
             <div className="p-4 space-y-2">
               <span className="text-xs font-medium text-[#0F172A] bg-[#38BDF8]/10 px-2 py-0.5 rounded">تجارت و سفر</span>
               <h4 className="text-base font-bold text-white">پوستر گردشگری کوهستان‌های مه‌آلود</h4>
@@ -163,7 +161,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
 
           <div className="group relative overflow-hidden rounded-2xl bg-[#1E293B] border border-[#0F172A]">
             <img
-              src={userImageGallery2}
+              src="/__l5e/assets-v1/223c68d9-64db-4c3c-a572-34b853d2ec54/prototype-commerce.jpg"
               alt="تجارت الکترونیک مد"
               className="h-64 w-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
