@@ -2,6 +2,7 @@ import React from 'react';
 import { Sparkles, ArrowRight, Wand2, BookOpen, ShieldCheck, CheckCircle2, TrendingUp, Image as ImageIcon, Zap, Layers, Star } from 'lucide-react';
 import userImage1 from "../assets/user-image-198aeabd5f0a41ce9fa7a6bee101566e-1";
 import userPhoto_5847bbad4fb49ff2c43255_1 from "../assets/user-image-c26dc6cc4f5847bbad4fb49ff2c43255-1";
+import userPhoto_2d4572a5bf7db9d745e69c_1 from "../assets/user-image-a4d03e5bae2d4572a5bf7db9d745e69c-1";
 
 interface HomeViewProps {
   onNavigate: (view: string) => void;
@@ -151,7 +152,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <div className="group relative overflow-hidden rounded-2xl bg-[#1E293B] border border-[#0F172A]">
-            <img src={userImage1} alt="Image" className="h-64 w-full object-cover transition-transform duration-500 group-hover:scale-105 object-contain" />
+            <img src={userPhoto_2d4572a5bf7db9d745e69c_1} alt="Image" className="h-64 w-full object-cover transition-transform duration-500 group-hover:scale-105 object-contain object-contain" />
             <div className="p-4 space-y-2">
               <span className="text-xs font-medium text-[#0F172A] bg-[#38BDF8]/10 px-2 py-0.5 rounded">تجارت و سفر</span>
               <h4 className="text-base font-bold text-white">پوستر گردشگری کوهستان‌های مه‌آلود</h4>
