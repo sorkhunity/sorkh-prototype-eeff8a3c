@@ -192,7 +192,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
       {/* Testimonials */}
       <section className="space-y-8">
         <div className="text-center max-w-2xl mx-auto space-y-3">
-          <h2 className="text-3xl font-bold text-white">تجربیات طراحان و کاربران «پرامپت پارادایس»</h2>
+          <h2 className="text-3xl font-bold text-white">تجربیات طراحان و کاربران «Prompt paradise»</h2>
           <p className="text-slate-400">ببینید اعضای جامعه چطور ایده‌های خود را به درآمد تبدیل کرده‌اند</p>
         </div>
 
