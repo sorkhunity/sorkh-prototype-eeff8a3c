@@ -1,5 +1,6 @@
 import React from 'react';
 import { Sparkles, ArrowRight, Wand2, BookOpen, ShieldCheck, CheckCircle2, TrendingUp, Image as ImageIcon, Zap, Layers, Star } from 'lucide-react';
+import userPhoto_5847bbad4fb49ff2c43255_1 from "../assets/user-image-c26dc6cc4f5847bbad4fb49ff2c43255-1";
 
 interface HomeViewProps {
   onNavigate: (view: string) => void;
@@ -73,7 +74,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenAuth }) =>
                 alt="نمونه خروجی پرامپت پارادایس"
                 className="h-96 w-full object-cover transition-transform duration-700 hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A] via-transparent to-transparent opacity-90" />
+              <img src={userPhoto_5847bbad4fb49ff2c43255_1} alt="Image" className="absolute inset-0 opacity-90 object-contain" />
               
               <div className="absolute bottom-4 left-4 right-4 rounded-xl bg-[#0F172A]/90 backdrop-blur-md p-4 border border-slate-700">
                 <div className="flex items-center justify-between mb-2">
